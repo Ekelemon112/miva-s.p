@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academic Planner | Solomon Nwachukwu</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="navbar" aria-label="Main navigation">
+            <a class="logo" href="index.html">SN</a>
+            <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">Menu</button>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a class="active" href="planner.html">Planner</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="page">
+        <section class="page-heading">
+            <p class="eyebrow">Academic Planner</p>
+            <h1>Manage study tasks and assignment deadlines</h1>
+        </section>
+
+        <section class="planner-layout">
+            <form class="task-form" id="taskForm">
+                <label for="taskInput">Add a new task</label>
+                <div class="input-row">
+                    <input type="text" id="taskInput" placeholder="Study COS106">
+                    <button class="btn primary" type="submit">Add Task</button>
+                </div>
+            </form>
+
+            <div class="planner-summary" aria-live="polite">
+                <span><strong id="totalTasks">0</strong> total</span>
+                <span><strong id="completedTasks">0</strong> completed</span>
+            </div>
+
+            <ul id="taskList" class="task-list"></ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Solomon Nwachukwu. All rights reserved.</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/planner.js"></script>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Solomon Nwachukwu</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="navbar" aria-label="Main navigation">
+            <a class="logo" href="index.html">SN</a>
+            <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">Menu</button>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="planner.html">Planner</a></li>
+                <li><a class="active" href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="page">
+        <section class="page-heading">
+            <p class="eyebrow">Contact</p>
+            <h1>Send a message</h1>
+        </section>
+
+        <section class="contact-layout">
+            <form id="contactForm" class="contact-form" novalidate>
+                <label for="name">Name</label>
+                <input type="text" id="name" placeholder="Your full name">
+
+                <label for="email">Email</label>
+                <input type="email" id="email" placeholder="you@example.com">
+
+                <label for="phone">Phone Number</label>
+                <input type="text" id="phone" placeholder="08012345678">
+
+                <label for="message">Message</label>
+                <textarea id="message" rows="6" placeholder="Write your message here"></textarea>
+
+                <button class="btn primary" type="submit">Send</button>
+                <p id="formMessage" class="form-message" aria-live="polite"></p>
+            </form>
+
+            <aside class="contact-card">
+                <h2>Portfolio Details</h2>
+                <p><strong>Email:</strong> solomon.nwachukwu@miva.edu.ng</p>
+                <p><strong>Department:</strong> software engineering</p>
+                <p><strong>Institution:</strong> MIVA Open University</p>
+                <a href="https://pages.github.com" target="_blank" rel="noopener">GitHub Pages Hosting</a>
+            </aside>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Solomon Nwachukwu. All rights reserved.</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/contact.js"></script>
+</body>
+</html>
